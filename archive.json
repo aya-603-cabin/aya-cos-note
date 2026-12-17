@@ -1,5 +1,14 @@
 [
   {
+    "id": "special-2026-12-17-xian-snow",
+    "type": "special",
+    "date": "2026-12-17",
+    "edition": "绫语外拍签 · 雪景特刊",
+    "title": "西安雪景外拍与 Cosplay 摄影特刊",
+    "topic": "西安雪景外拍特刊",
+    "path": "specials/2026-12-17-xian-snow/"
+  },
+  {
     "id": "weekly-2026-12-15",
     "type": "weekly",
     "date": "2026-12-15",
