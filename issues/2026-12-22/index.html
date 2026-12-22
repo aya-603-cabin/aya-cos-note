@@ -1,0 +1,1895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>绫语外拍签 · 西安 Cosplay 外拍参考（2026-12-22）</title>
+<style>@font-face{font-family:"AyaHand";src:url("./assets/aya-hand.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{
+  color-scheme:light;
+  --ink:#363142;
+  --muted:#69637a;
+  --accent:#736ec7;
+  --accent-soft:rgba(130,118,196,.13);
+  --accent-pink:#c86c93;
+  --accent-gold:#b68e50;
+  --link:#924570;
+  --paper-bg:#fff8e4;
+  --clip-bg:#eceaf6;
+  --clip-card:#fbfafe;
+  --memo-bg:#f4edf9;
+  --memo-tape:rgba(182,142,80,.28);
+  --rule:rgba(176,146,114,.19);
+  --backdrop-bg:#dce4ef;
+  --ambient-glow:radial-gradient(circle at 82% 8%,rgba(255,248,228,.42),transparent 55%);
+  --lamp-glow:none;
+  --note-shadow:0 12px 30px rgba(46,56,88,.14),0 2px 7px rgba(46,56,88,.07);
+  --hand:"AyaHand","STKaiti","KaiTi","SimSun",cursive,serif;
+  --sans:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",sans-serif;
+  --paper:url("./assets/paper.webp");
+  --note-print:url("./assets/note-print.webp");
+  --clip-print:url("./assets/clip-print.webp");
+  --portrait:url("./assets/hero.webp");
+  --portrait-blur:url("./assets/hero-blur.webp");
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#ebe7f2}
+html,body{margin:0;padding:0;min-height:100%;width:100%;overflow-x:clip}
+body{
+  color:var(--ink);
+  background:transparent;
+  font-family:var(--sans);
+}
+
+.ambient-bg{
+  position:fixed;
+  inset:0;
+  z-index:-3;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 18% 12%,rgba(255,248,236,.34),transparent 55%),
+    linear-gradient(180deg,rgba(246,242,250,.28),rgba(236,240,248,.42)),
+    var(--portrait-blur) center / cover no-repeat;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  background:var(--portrait) 0% center / auto 100% no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,#000 68%,transparent 94%);
+  mask-image:linear-gradient(90deg,#000 68%,transparent 94%);
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:var(--ambient-glow);
+}
+
+.hero-banner{
+  display:none;
+}
+
+main{
+  position:relative;
+  z-index:1;
+  width:min(47%,700px);
+  margin-left:auto;
+  margin-right:clamp(20px,2.8vw,48px);
+  padding:clamp(28px,4.5vh,52px) 0 64px;
+}
+
+/* Top sticky note / tear-off memo (Warm butter-cream) */
+.note-wrap{
+  position:relative;
+  margin-bottom:22px;
+}
+
+.note-wrap::after{
+  content:"";
+  position:absolute;
+  inset:7px -6px -7px 6px;
+  z-index:-1;
+  border-radius:10px 10px 14px 10px;
+  background:rgba(248,238,214,.86);
+  border:1px solid rgba(176,146,114,.22);
+  box-shadow:0 6px 18px rgba(42,36,68,.12);
+  transform:rotate(0.8deg);
+}
+
+.note-sheet{
+  position:relative;
+  padding:30px clamp(24px,3.6vw,50px) 28px;
+  border-radius:8px 8px 18px 8px;
+  border:1px solid rgba(182,150,114,.28);
+  background:
+    var(--lamp-glow),
+    linear-gradient(180deg,rgba(255,232,190,.24) 0,transparent 74px),
+    var(--paper-bg) var(--paper) center / 240px auto;
+  box-shadow:var(--note-shadow);
+  isolation:isolate;
+  overflow-wrap:anywhere;
+}
+
+.note-sheet::before{
+  content:"";
+  position:absolute;
+  inset:10px 10px 8px;
+  z-index:-1;
+  pointer-events:none;
+  border-radius:inherit;
+  background:var(--note-print) center / 100% 100% no-repeat;
+  opacity:.82;
+}
+
+.note-sheet::after{
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:0;
+  width:24px;
+  height:24px;
+  pointer-events:none;
+  background:linear-gradient(135deg,rgba(218,200,174,.55) 48%,rgba(0,0,0,.04) 50%,transparent 52%);
+  border-top-left-radius:6px;
+}
+
+.cat-clip{
+  position:absolute;
+  top:-16px;
+  right:clamp(22px,3.4vw,42px);
+  width:clamp(34px,3.4vw,44px);
+  height:auto;
+  z-index:3;
+  pointer-events:none;
+  color:#b6935a;
+  transform:rotate(7deg);
+  filter:drop-shadow(0 3px 4px rgba(42,35,68,.24));
+}
+
+.dateline{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px 10px;
+  padding-right:clamp(54px,6vw,74px);
+  margin-bottom:14px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+.dateline time{
+  font:italic 15px Georgia,serif;
+  letter-spacing:.02em;
+}
+
+.edition-pill,.archive-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:2px 10px;
+  border-radius:999px;
+  background:rgba(182,142,80,.13);
+  border:1px solid rgba(182,142,80,.26);
+  color:#7a5b33;
+  font-size:12px;
+  letter-spacing:.03em;
+}
+
+.archive-btn{
+  cursor:pointer;
+  font-family:var(--sans);
+  background:rgba(115,110,199,.11);
+  border-color:rgba(115,110,199,.28);
+  color:#524b8a;
+  transition:background .15s ease;
+}
+
+.archive-btn:hover{
+  background:rgba(115,110,199,.2);
+}
+
+.edition-pill.is-special{
+  background:rgba(200,108,147,.14);
+  border-color:rgba(200,108,147,.32);
+  color:#8c395f;
+}
+
+.home-back-link{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  padding:2px 10px;
+  border-radius:999px;
+  background:rgba(115,110,199,.08);
+  border:1px solid rgba(115,110,199,.24);
+  color:#524b8a;
+  font-size:12px;
+  text-decoration:none;
+  transition:background .15s ease;
+}
+
+.home-back-link:hover{
+  background:rgba(115,110,199,.18);
+  text-decoration:none;
+}
+
+.edition-pill .star{
+  color:var(--accent-pink);
+  font-size:11px;
+}
+
+.note-sheet h1{
+  font-family:var(--hand);
+  font-size:clamp(30px,2.7vw,38px);
+  font-weight:400;
+  color:#58453a;
+  margin:8px 0 10px;
+  line-height:1.3;
+}
+
+.hand{
+  font-family:var(--hand);
+  font-size:clamp(21px,1.8vw,25px);
+  line-height:1.82;
+  letter-spacing:.01em;
+  background:repeating-linear-gradient(transparent 0 calc(1.82em - 1px),var(--rule) calc(1.82em - 1px) 1.82em);
+}
+
+.hand p{margin:0}
+.hand p+p{padding-top:.9em}
+
+.sign-row{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:16px;
+  margin-top:22px;
+  padding-top:8px;
+}
+
+.sign-row.no-memo{
+  justify-content:flex-end;
+}
+
+.mini-memo{
+  position:relative;
+  flex:0 1 285px;
+  padding:15px 15px 12px;
+  background:var(--memo-bg);
+  border:1px solid rgba(146,126,198,.28);
+  border-radius:3px 3px 8px 3px;
+  box-shadow:0 5px 14px rgba(52,44,82,.12);
+  transform:rotate(-1.5deg);
+  font-family:var(--hand);
+  font-size:18px;
+  line-height:1.55;
+  color:#413956;
+}
+
+.mini-memo::before{
+  content:"";
+  position:absolute;
+  top:-7px;
+  left:24px;
+  width:52px;
+  height:14px;
+  background:var(--memo-tape);
+  border-inline:1px solid rgba(255,255,255,.45);
+  transform:rotate(2deg);
+}
+
+.mini-memo-label{
+  display:block;
+  margin-bottom:3px;
+  font-family:var(--sans);
+  font-size:11px;
+  letter-spacing:.06em;
+  color:#6c5c94;
+}
+
+.clip-memo{
+  flex:none;
+  padding:13px 14px 11px;
+  background:linear-gradient(180deg,rgba(255,238,198,.38) 0,transparent 36px),#fff8e6;
+  border:1px solid rgba(182,146,104,.34);
+  border-radius:3px 3px 9px 3px;
+  box-shadow:0 5px 14px rgba(48,42,74,.11);
+  transform:rotate(1.2deg);
+  font-size:16px;
+  line-height:1.56;
+  color:#483c36;
+}
+
+.clip-memo::before{
+  left:50%;
+  width:48px;
+  height:13px;
+  background:rgba(154,144,216,.34);
+  transform:translateX(-50%) rotate(-1.8deg);
+}
+
+.clip-memo .mini-memo-label{
+  color:#8a6236;
+}
+
+.signature-block{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:6px;
+  margin-left:auto;
+  flex-shrink:0;
+}
+
+.stamp{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:4px 10px;
+  border:1.5px solid rgba(176,102,138,.58);
+  border-radius:6px;
+  color:#9c5379;
+  font-size:12px;
+  font-family:var(--sans);
+  letter-spacing:.06em;
+  transform:rotate(-3.5deg);
+  background:rgba(255,250,252,.72);
+  white-space:nowrap;
+}
+
+.stamp svg{
+  width:13px;
+  height:13px;
+  flex-shrink:0;
+}
+
+/* Clippings sheet */
+.clippings{
+  position:relative;
+  margin:0 4px;
+  padding:28px clamp(24px,3.8vw,48px) 34px;
+  border-radius:10px;
+  border:1px solid rgba(118,108,186,.26);
+  border-top:3px solid rgba(115,110,199,.5);
+  background-color:var(--clip-bg);
+  background-image:
+    linear-gradient(90deg,rgba(232,229,245,.16),rgba(244,242,251,.86) 16%,rgba(244,242,251,.88) 84%,rgba(232,229,245,.16)),
+    var(--clip-print);
+  background-size:100% 100%,100% auto;
+  background-repeat:no-repeat,repeat-y;
+  box-shadow:0 8px 24px rgba(42,36,68,.13);
+  overflow-wrap:anywhere;
+}
+
+.clippings-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.label{
+  font-family:var(--hand);
+  font-size:28px;
+  color:#4c4476;
+}
+
+.scope,small,figcaption{
+  font-size:13px;
+  line-height:1.65;
+  color:var(--muted);
+}
+
+.scope{
+  margin:6px 0 14px;
+}
+
+/* Quick Jump Nav */
+.jump-nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:0 0 18px;
+  padding:10px 12px;
+  border-radius:10px;
+  background:rgba(255,255,255,.68);
+  border:1px solid rgba(115,110,199,.18);
+}
+
+.jump-pill{
+  display:inline-flex;
+  align-items:center;
+  padding:4px 11px;
+  border-radius:999px;
+  background:rgba(115,110,199,.1);
+  color:#4c4476;
+  font-size:13px;
+  text-decoration:none;
+  transition:background .15s ease,transform .15s ease;
+}
+
+.jump-pill:hover{
+  background:rgba(115,110,199,.22);
+  transform:translateY(-1px);
+  text-decoration:none;
+}
+
+.sec-block{
+  scroll-margin-top:14px;
+}
+
+.sec-title{
+  font-family:var(--hand);
+  font-size:25px;
+  font-weight:400;
+  color:#4c4476;
+  margin:0 0 14px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.sec-sub{
+  font-family:var(--sans);
+  font-size:12px;
+  color:var(--muted);
+  font-weight:400;
+}
+
+.cos-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin:0 0 8px;
+}
+
+.cos-tag{
+  display:inline-block;
+  padding:2px 8px;
+  border-radius:6px;
+  font-size:11.5px;
+  background:rgba(200,108,147,.11);
+  border:1px solid rgba(200,108,147,.25);
+  color:#8f3c63;
+}
+
+article,.briefs,.gallery,.master-section{
+  padding:22px 0;
+  border-top:1px dashed rgba(115,110,199,.28);
+}
+
+/* Polaroid cards */
+.polaroid-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.polaroid{
+  position:relative;
+  padding:11px 11px 14px;
+  background:#ffffff;
+  border:1px solid rgba(115,110,199,.16);
+  border-radius:3px;
+  box-shadow:0 6px 18px rgba(48,42,74,.11);
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+
+.polaroid::before{
+  content:"";
+  position:absolute;
+  top:-9px;
+  left:50%;
+  width:64px;
+  height:16px;
+  transform:translateX(-50%) rotate(-1.5deg);
+  background:rgba(154,144,216,.34);
+  border-inline:1px solid rgba(255,255,255,.5);
+  pointer-events:none;
+}
+
+.polaroid:nth-child(odd){transform:rotate(-0.6deg)}
+.polaroid:nth-child(even){transform:rotate(0.6deg)}
+.polaroid:hover{
+  transform:rotate(0deg) translateY(-2px);
+  box-shadow:0 10px 24px rgba(48,42,74,.15);
+}
+
+.polaroid figure{
+  margin:0;
+  background:var(--clip-card);
+}
+
+.polaroid img{
+  display:block;
+  width:100%;
+  max-height:420px;
+  object-fit:contain;
+  border-radius:2px;
+  cursor:zoom-in;
+}
+
+.polaroid figcaption{
+  padding:7px 2px 2px;
+}
+
+.print-note{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding:8px 2px 0;
+}
+
+.print-note p{
+  font-size:14.5px;
+  line-height:1.7;
+  margin:0;
+}
+
+.print-note a{
+  align-self:flex-start;
+  overflow-wrap:anywhere;
+}
+
+.zoom-btn{
+  display:block;
+  width:100%;
+  padding:0;
+  border:0;
+  background:none;
+  font:inherit;
+  color:inherit;
+  text-align:left;
+  cursor:zoom-in;
+}
+
+.zoom-btn:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+  border-radius:4px;
+}
+
+/* Stories */
+.pictured{
+  display:grid;
+  grid-template-columns:minmax(0,.9fr) minmax(0,1fr);
+  gap:20px;
+  align-items:center;
+}
+
+.pictured > *, .storycopy{
+  min-width:0;
+}
+
+article figure{
+  margin:0;
+  padding:6px 6px 3px;
+  background:#ffffff;
+  border:1px solid rgba(115,110,199,.16);
+  box-shadow:0 3px 10px rgba(48,42,74,.1);
+}
+
+article figure img{
+  display:block;
+  width:100%;
+  max-height:480px;
+  object-fit:contain;
+  background:#f8f7fc;
+  cursor:zoom-in;
+}
+
+article figcaption{
+  padding:5px 4px 2px;
+}
+
+article h2{
+  font-family:var(--hand);
+  font-size:24px;
+  font-weight:400;
+  color:#403860;
+  margin:4px 0 8px;
+  line-height:1.38;
+}
+
+.storycopy p,.briefs p{
+  font-size:15.5px;
+  line-height:1.8;
+  margin:8px 0;
+}
+
+.briefs p{
+  margin:10px 0;
+}
+
+.briefs b{
+  color:#463f6b;
+}
+
+article.has-note:not(.pictured){
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(200px,245px);
+  gap:22px;
+  align-items:start;
+}
+
+.pictured.has-note .clip-memo{
+  margin-top:14px;
+  max-width:340px;
+  transform:rotate(-0.8deg);
+}
+
+/* Master Photography Gallery Showcase */
+.master-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+}
+
+.master-card{
+  background:linear-gradient(160deg,#29253b,#1d1b2c);
+  color:#eeeaf7;
+  border:1px solid rgba(226,196,136,.3);
+  border-radius:12px;
+  padding:18px;
+  box-shadow:0 10px 26px rgba(24,21,38,.2);
+}
+
+.master-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:12px;
+}
+
+.master-nameplate{
+  font-family:var(--hand);
+  font-size:24px;
+  color:#f2d294;
+  margin:0;
+}
+
+.master-style{
+  font-size:12px;
+  padding:2px 9px;
+  border-radius:999px;
+  background:rgba(242,210,148,.13);
+  border:1px solid rgba(242,210,148,.3);
+  color:#f2d294;
+}
+
+.master-frame{
+  margin:0 0 14px;
+  padding:8px;
+  background:#141320;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:6px;
+}
+
+.master-frame img{
+  display:block;
+  width:100%;
+  max-height:460px;
+  object-fit:contain;
+  border-radius:4px;
+  cursor:zoom-in;
+}
+
+.master-frame figcaption{
+  color:#a8a2bf;
+  padding:6px 4px 0;
+  font-size:12.5px;
+}
+
+.master-points{
+  display:grid;
+  gap:8px;
+  font-size:14.5px;
+  line-height:1.75;
+}
+
+.master-points p{
+  margin:0;
+}
+
+.master-point-label{
+  display:inline-block;
+  margin-right:6px;
+  padding:1px 7px;
+  border-radius:4px;
+  font-size:12px;
+  background:rgba(154,144,216,.2);
+  color:#d9d4ff;
+}
+
+.master-card a{
+  display:inline-block;
+  margin-top:10px;
+  color:#f2cf8d;
+  text-decoration-color:rgba(242,207,141,.45);
+}
+
+.sheet-footer{
+  margin-top:22px;
+  padding-top:14px;
+  border-top:1px dashed rgba(115,110,199,.28);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  font-size:12.5px;
+  color:var(--muted);
+}
+
+a{
+  color:var(--link);
+  font-size:14px;
+  text-underline-offset:4px;
+  text-decoration-color:rgba(146,69,112,.45);
+}
+
+a:hover,a:focus-visible{
+  text-decoration-thickness:2px;
+  text-decoration-color:var(--link);
+}
+
+/* Multi-image horizontal scroll-snap carousel */
+.carousel{
+  position:relative;
+  width:100%;
+  overflow:hidden;
+  border-radius:3px;
+}
+
+.carousel-track{
+  display:flex;
+  align-items:center;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+  touch-action:pan-x pan-y;
+}
+
+.carousel-track::-webkit-scrollbar{
+  display:none;
+}
+
+.carousel-slide{
+  flex:0 0 100%;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  scroll-snap-align:center;
+  scroll-snap-stop:always;
+}
+
+.carousel-badge{
+  position:absolute;
+  top:8px;
+  right:8px;
+  padding:2px 8px;
+  border-radius:999px;
+  background:rgba(28,25,44,.68);
+  color:#fff;
+  font-size:11.5px;
+  line-height:1.4;
+  letter-spacing:.04em;
+  pointer-events:none;
+}
+
+.carousel-nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.35);
+  background:rgba(28,25,44,.58);
+  color:#fff;
+  font-size:18px;
+  line-height:1;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 0 2px;
+  transition:opacity .15s ease,background .15s ease;
+}
+
+.carousel-nav.prev{left:7px}
+.carousel-nav.next{right:7px}
+.carousel-nav:hover{background:rgba(28,25,44,.82)}
+.carousel-nav:disabled{opacity:.25;cursor:default}
+
+.carousel-dots{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  padding:6px 0 2px;
+}
+
+.carousel-dot{
+  width:7px;
+  height:7px;
+  padding:0;
+  border:0;
+  border-radius:999px;
+  background:rgba(115,110,199,.28);
+  cursor:pointer;
+  transition:width .18s ease,background .18s ease;
+}
+
+.carousel-dot:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+
+.carousel-dot.is-active{
+  width:15px;
+  background:var(--accent);
+}
+
+.master-frame .carousel-dot{
+  background:rgba(242,210,148,.28);
+}
+
+.master-frame .carousel-dot.is-active{
+  background:#f2d294;
+}
+
+/* Lightbox & Archive Modal (<dialog>) */
+dialog.lightbox-dialog,dialog.archive-dialog{
+  margin:auto;
+  padding:0;
+  border:none;
+  background:transparent;
+  max-width:96vw;
+  max-height:94vh;
+  overflow:visible;
+  color:var(--ink);
+}
+
+dialog.lightbox-dialog::backdrop,dialog.archive-dialog::backdrop{
+  background:rgba(20,18,32,.86);
+  backdrop-filter:blur(4px);
+}
+
+.lightbox-wrap{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.lightbox-img{
+  max-width:94vw;
+  max-height:86vh;
+  object-fit:contain;
+  border-radius:6px;
+  box-shadow:0 16px 40px rgba(0,0,0,.45);
+}
+
+.lightbox-close,.modal-close{
+  position:absolute;
+  top:10px;
+  right:10px;
+  z-index:2;
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.25);
+  background:rgba(36,33,54,.86);
+  color:#fff;
+  font-size:20px;
+  line-height:1;
+  cursor:pointer;
+}
+
+.lightbox-counter{
+  position:absolute;
+  top:12px;
+  left:12px;
+  z-index:2;
+  padding:3px 10px;
+  border-radius:999px;
+  background:rgba(36,33,54,.82);
+  border:1px solid rgba(255,255,255,.2);
+  color:#fff;
+  font-size:12.5px;
+}
+
+.lightbox-nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:2;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.28);
+  background:rgba(36,33,54,.82);
+  color:#fff;
+  font-size:24px;
+  line-height:1;
+  padding:0 0 3px;
+  cursor:pointer;
+}
+
+.lightbox-prev{left:10px}
+.lightbox-next{right:10px}
+.lightbox-nav:disabled{opacity:.3;cursor:default}
+.lightbox-nav[hidden],.lightbox-counter[hidden]{display:none}
+
+.modal-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  width:min(460px,92vw);
+  max-height:80vh;
+  overflow:hidden;
+  padding:22px 20px;
+  border-radius:12px;
+  background:#fffaf0;
+  border:1px solid rgba(182,150,114,.35);
+  color:var(--ink);
+  box-shadow:0 18px 42px rgba(0,0,0,.35);
+}
+
+.modal-card h3{
+  font-family:var(--hand);
+  font-size:24px;
+  font-weight:400;
+  margin:0 0 10px;
+  padding-right:34px;
+  flex-shrink:0;
+}
+
+.archive-filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin:0 0 12px;
+  flex-shrink:0;
+}
+
+.archive-filter{
+  padding:4px 12px;
+  border-radius:999px;
+  border:1px solid rgba(115,110,199,.24);
+  background:rgba(115,110,199,.07);
+  color:#4c4476;
+  font-family:var(--sans);
+  font-size:12.5px;
+  cursor:pointer;
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+
+.archive-filter:hover{
+  background:rgba(115,110,199,.16);
+}
+
+.archive-filter.is-active{
+  background:#5c55a6;
+  border-color:#5c55a6;
+  color:#fff;
+}
+
+.archive-list{
+  list-style:none;
+  margin:0;
+  padding:0 2px 0 0;
+  display:grid;
+  gap:10px;
+  overflow-y:auto;
+  flex:1;
+}
+
+.archive-list li{
+  padding:10px 12px;
+  border-radius:8px;
+  background:rgba(115,110,199,.08);
+  border:1px solid rgba(115,110,199,.18);
+  font-size:14px;
+}
+
+.archive-list li.archive-empty{
+  text-align:center;
+  color:var(--muted);
+  background:rgba(115,110,199,.04);
+}
+
+.archive-link{
+  display:block;
+  color:inherit;
+  text-decoration:none;
+}
+
+.archive-meta{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:4px;
+}
+
+.archive-badge{
+  display:inline-block;
+  padding:1px 7px;
+  border-radius:999px;
+  font-size:11px;
+  line-height:1.45;
+  letter-spacing:.03em;
+}
+
+.archive-badge.is-weekly{
+  background:rgba(115,110,199,.14);
+  border:1px solid rgba(115,110,199,.28);
+  color:#4c4476;
+}
+
+.archive-badge.is-special{
+  background:rgba(200,108,147,.14);
+  border:1px solid rgba(200,108,147,.3);
+  color:#8c395f;
+}
+
+.archive-link:hover .archive-title{
+  text-decoration:underline;
+  color:var(--link);
+}
+
+@media (max-width:850px){
+  html,body{
+    background:var(--clip-bg);
+  }
+  .ambient-bg,body::before,body::after{
+    display:none;
+  }
+  .hero-banner{
+    display:block;
+    width:100%;
+    aspect-ratio:4 / 3;
+    max-height:420px;
+    overflow:hidden;
+    border-radius:0;
+    box-shadow:none;
+    background:#fff8e4;
+  }
+  .hero-banner img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 16%;
+    cursor:zoom-in;
+  }
+  main{
+    width:100%;
+    max-width:100%;
+    margin:-18px 0 0;
+    padding:0;
+    position:relative;
+    z-index:2;
+  }
+  .note-wrap{
+    width:100%;
+    margin-bottom:0;
+  }
+  .note-wrap::after{
+    display:none;
+  }
+  .note-sheet{
+    border-radius:18px 18px 0 0;
+    border-inline:none;
+    border-bottom:none;
+    box-shadow:0 -4px 16px rgba(42,36,68,.12);
+    padding:22px 16px 22px;
+  }
+  .note-sheet::before{
+    inset:6px;
+    background-size:100% 100%;
+    opacity:.68;
+  }
+  .cat-clip{
+    width:32px;
+    top:-13px;
+    right:18px;
+  }
+  .sign-row{
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .mini-memo{
+    flex:none;
+    max-width:100%;
+    transform:rotate(-0.6deg);
+  }
+  .signature-block{
+    align-items:flex-end;
+  }
+  .clippings{
+    margin:0;
+    border-radius:0;
+    border-inline:none;
+    border-bottom:none;
+    box-shadow:none;
+    padding:22px 14px 36px;
+  }
+  .carousel-nav{
+    display:none;
+  }
+  .polaroid-grid{
+    grid-template-columns:minmax(0,1fr);
+    gap:18px;
+  }
+  .polaroid:nth-child(odd),.polaroid:nth-child(even){
+    transform:none;
+  }
+  .polaroid img{
+    max-height:66vh;
+  }
+}
+
+@media (min-width:851px) and (max-width:1180px){
+  .polaroid-grid,
+  .pictured,
+  article.has-note:not(.pictured),
+  .brief-item.has-note{
+    grid-template-columns:minmax(0,1fr);
+    gap:14px;
+  }
+  .polaroid:nth-child(odd),.polaroid:nth-child(even){
+    transform:none;
+  }
+}
+
+@media (max-width:620px){
+  .pictured,
+  article.has-note:not(.pictured),
+  .brief-item.has-note{
+    grid-template-columns:minmax(0,1fr);
+    gap:12px;
+  }
+  article figure img{
+    max-height:62vh;
+  }
+  .dateline{
+    font-size:11.5px;
+    padding-right:44px;
+  }
+  .jump-nav{
+    gap:6px;
+    padding:8px 10px;
+  }
+  .jump-pill{
+    font-size:12.5px;
+    padding:4px 9px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="ambient-bg" aria-hidden="true"></div>
+<div class="hero-banner">
+  <button type="button" class="zoom-btn" style="height:100%" data-zoom-btn="1" aria-label="放大查看顶部插画">
+    <img src="./assets/hero.webp" alt="冬日西安红墙银杏庭院里拿着相机的猫耳少女插画">
+  </button>
+</div>
+<main>
+  <div class="note-wrap">
+    <svg class="cat-clip" viewBox="0 0 48 68" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 28V16l5.5 6.8a11 11 0 0 1 11 0L35 16v32a11 11 0 0 1-22 0V24"/><path d="M19 32v14a5 5 0 0 0 10 0V30" opacity=".88"/></svg>
+    <section class="note-sheet" aria-label="绫语外拍签">
+      <div class="dateline">
+        <time>2026.12.22</time>
+        <span class="edition-pill"><span class="star">✦</span>绫语外拍签 · 西安周刊</span>
+        <a class="home-back-link" href="../../">← 最新周刊</a>
+        <button type="button" class="archive-btn" id="openArchiveBtn">往期合集 (4)</button>
+      </div>
+      <h1>西安冬日外拍与 Cosplay 摄影参考</h1>
+      <div class="hand"><p>刚过冬至，西安早晚的风刮得更冷了，出门拍照能少挨冻就少挨冻。这周挑了三处十一月底到十二月中旬的同城实拍参考：不想受冻可以钻进星悦MALL五楼游戏区后头借蓝霓虹拍机能感，想追雪景就去汉长安城未央宫北门大片松林，或者挑片开阔河岸拍风雪背影喵。</p><p>动作库夹了一张能直接照着摆的校园画室九宫格和一组猫耳坐躺互动三连；布光拆了四套实用方案，欧风书房八灯、两条夜景双灯外加白棚低成本铁链黑纱布景都在里头。带页码的图框记得往左划翻看原图、现场灯位和参数。</p></div>
+      <div class="sign-row">
+        <aside class="mini-memo" aria-label="绫插一嘴"><span class="mini-memo-label">绫插一嘴</span>这周外景有雪地也有室内商场：拍雪记得曝光补偿先加一点避免画面发灰，备用电池贴身放暖和处；商场游戏区借机位拍摄时先避开游玩的人流，别架太大三脚架。</aside>
+        <div class="signature-block">
+          <span class="stamp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="7.2" cy="8.2" rx="1.7" ry="2.2" transform="rotate(-14 7.2 8.2)"/><ellipse cx="11.2" cy="6.4" rx="1.6" ry="2.2"/><ellipse cx="15.3" cy="7.5" rx="1.7" ry="2.2" transform="rotate(14 15.3 7.5)"/><ellipse cx="18.1" cy="11.2" rx="1.5" ry="2" transform="rotate(24 18.1 11.2)"/><path d="M12.2 11.1c-3.1 0-5.4 2.4-5.4 5 0 1.8 1.3 3 3.1 3 .9 0 1.5-.3 2.3-.3s1.4.3 2.3.3c1.8 0 3.1-1.2 3.1-3 0-2.6-2.3-5-5.4-5z"/></svg><span>绫整理</span></span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="clippings" aria-label="外拍剪报">
+    <div class="clippings-head">
+      <div class="label">本周外拍剪报与动作库</div>
+    </div>
+    <p class="scope">取材范围：小红书纯实拍 Cosplay 与人像参考（2026-12-22 周刊，已剔除空景贴、重复组图与软广）。同季西安点位为 2026 年 11 月下旬至 12 月中旬实发作品，多图支持左滑翻页。</p>
+    <nav class="jump-nav" aria-label="栏目快速跳转">
+      <a class="jump-pill" href="#sec-poses">动作姿势</a>
+      <a class="jump-pill" href="#sec-locations">西安外景</a>
+      <a class="jump-pill" href="#sec-lighting">构图布光</a>
+      <a class="jump-pill" href="#sec-masters">大师赏析</a>
+      <a class="jump-pill" href="#sec-color">调色后期</a>
+    </nav>
+
+    <section id="sec-poses" class="gallery sec-block"><h2 class="sec-title">拍照动作与姿势参考 <span class="sec-sub">点图放大 · 多图可左滑</span></h2><div class="polaroid-grid">
+        <div class="polaroid">
+          <figure><button type="button" class="zoom-btn" data-zoom-btn="1" data-group="pose-0" data-index="0" aria-label="放大查看：金发双马尾制服角色在纯白棚搭配木画架和课桌椅的九宫格姿势参考图"><img src="./assets/item_15.webp" alt="金发双马尾制服角色在纯白棚搭配木画架和课桌椅的九宫格姿势参考图" loading="lazy" decoding="async"></button><figcaption>小红书 · 六幺幺（摄影 @葱葱葱子er摄影版）</figcaption></figure>
+          <div class="print-note">
+            <div class="cos-tags"><span class="cos-tag">九宫格动作模板</span><span class="cos-tag">校园 / 画室</span></div>
+            <p>制服角色带道具九宫格参考：从倚着画架坐凳捏画笔、靠课桌单脚后勾、席地托颌，到把画板举向镜头前制造景深互动，一组课桌加画架就能变出九种不同构图。</p>
+            <a href="https://www.xiaohongshu.com/explore/69dcb7ce0000000023011565?xsec_token=ABxrXE3JVXHNc1eNnXK0iGdeANo0kmb1H-Ly0SlLs4fvs=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+          </div>
+        </div>
+        <div class="polaroid">
+          
+      <figure>
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="小红书 · 一只香菜蛋糕（左滑看横图单张），可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="pose-1" data-index="0" aria-label="放大查看第 1 张：蓝白花艺棚内白发猫耳角色三格趴姿与伸手互动拼图">
+          <img src="./assets/item_16.webp" alt="蓝白花艺棚内白发猫耳角色三格趴姿与伸手互动拼图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="pose-1" data-index="1" aria-label="放大查看第 2 张：猫耳角色侧趴单肘撑地轻握拳靠颊的横向构图">
+          <img src="./assets/item_17.webp" alt="猫耳角色侧趴单肘撑地轻握拳靠颊的横向构图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="pose-1" data-index="2" aria-label="放大查看第 3 张：低机位双手张开朝镜头前伸并虚化手掌的互动近照">
+          <img src="./assets/item_18.webp" alt="低机位双手张开朝镜头前伸并虚化手掌的互动近照" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 3</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button><button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="切换到第 3 张"></button></div>
+        </div>
+        <figcaption>小红书 · 一只香菜蛋糕（左滑看横图单张）</figcaption>
+      </figure>
+          <div class="print-note">
+            <div class="cos-tags"><span class="cos-tag">低机位互动</span><span class="cos-tag">猫耳 / 棚拍</span></div>
+            <p>低机位趴姿三连参考（左滑看单张横图）：镜头贴近地面拍摄，配合单肘撑地扶颊、手里抓一件小道具以及双手大幅向前伸向镜头的透视感，不用复杂动作也能拍出亲近可爱的互动气氛。</p>
+            <a href="https://www.xiaohongshu.com/explore/6ab6639a00000000150002eb?xsec_token=ABT6JLEgxS547HDQnCJN0evEr8t9KxLJ_O2nD65-Z5s-Y=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+          </div>
+        </div></div></section>
+
+    <section id="sec-locations" class="sec-block">
+      <h2 class="sec-title" style="margin-top:22px">西安 Cos 外景机位 <span class="sec-sub">踩点与出片参考</span></h2>
+      <article class="lead pictured has-note">
+      <figure>
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="星悦MALL 五楼游戏区后侧｜冬日免挨冻蓝霓虹铁网机位，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-0" data-index="0" aria-label="放大查看第 1 张：绫波丽Cosplay蹲姿手持朗基努斯之枪与蓝色霓虹灯条及铁网背景">
+          <img src="./assets/item_01.webp" alt="绫波丽Cosplay蹲姿手持朗基努斯之枪与蓝色霓虹灯条及铁网背景" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-0" data-index="1" aria-label="放大查看第 2 张：近景闭眼托腮配合前侧暖色眩光遮挡的柔焦氛围照">
+          <img src="./assets/item_02.webp" alt="近景闭眼托腮配合前侧暖色眩光遮挡的柔焦氛围照" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-0" data-index="2" aria-label="放大查看第 3 张：背倚金属铁网抱臂回望的蓝调机械感半身照">
+          <img src="./assets/item_03.webp" alt="背倚金属铁网抱臂回望的蓝调机械感半身照" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 3</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button><button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="切换到第 3 张"></button></div>
+        </div>
+        <figcaption>实拍出镜 · @困木困 / 摄影 辣子师傅（左滑看单张）</figcaption>
+      </figure>
+      <div class="storycopy">
+        <small>2026-11-27 · 小红书 · 辣子师傅 · 室内恒温机位</small>
+        <h2>星悦MALL 五楼游戏区后侧｜冬日免挨冻蓝霓虹铁网机位</h2>
+        <div class="cos-tags"><span class="cos-tag">室内免受冻</span><span class="cos-tag">蓝霓虹铁网</span><span class="cos-tag">EVA / 机能向</span></div>
+        <p>十一月底刚发的新鲜同城点位，位置在西安星悦MALL五楼游戏区篮球机后方。金属铁网配合原生折线蓝光灯带直接自带机械与科幻感，冬天拍战斗服或紧身科幻向角色完全不用在室外吹冷风；左滑还能参考近景借橙色前景光斑柔化硬背景的拍法。</p>
+        <a href="https://www.xiaohongshu.com/explore/6b085b0f000000002b011c39?xsec_token=ABdh2wOc1HpCqpYP6DchJJzgMDhEonBn_8jNpExi5Bcp4=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="拍摄提示"><span class="mini-memo-label">拍摄提示</span>商业空间里尽量错开周末傍晚高峰，拿轻便单机和手里能举的小补光灯快拍快撤，别把道具或灯架挡在通道中间。</aside>
+      </div></article>
+      <article class="story pictured has-note">
+      <figure>
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="汉长安城未央宫遗址公园北门｜免费大雪松林与开阔草坪，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-1" data-index="0" aria-label="放大查看第 1 张：深绿色高大雪松林前撑浅蓝透明伞踏雪走过的全身侧面构图">
+          <img src="./assets/item_04.webp" alt="深绿色高大雪松林前撑浅蓝透明伞踏雪走过的全身侧面构图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-1" data-index="1" aria-label="放大查看第 2 张：大片白雪旷野中背向镜头奔向远处两棵大树的叙事背影">
+          <img src="./assets/item_05.webp" alt="大片白雪旷野中背向镜头奔向远处两棵大树的叙事背影" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 2</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button></div>
+        </div>
+        <figcaption>十二月雪景实拍 · 莓拉（左滑看旷野背影）</figcaption>
+      </figure>
+      <div class="storycopy">
+        <small>2026-12-16 · 小红书 · 莓拉 · 未央区</small>
+        <h2>汉长安城未央宫遗址公园北门｜免费大雪松林与开阔草坪</h2>
+        <div class="cos-tags"><span class="cos-tag">免费入园</span><span class="cos-tag">北门雪松林</span><span class="cos-tag">十二月实拍</span></div>
+        <p>十二月十六日刚发的实拍记录，直接从北门进入汉长安城未央宫国家考古遗址公园（作者标注开放时间 6:00–22:00，免费入园）。园子面积大、游客稀少，既有整齐高耸的深绿雪松墙，也有能拍出雪原感的两棵孤树与大草坪，很适配冬装常服、大衣或异域旅人题材。</p>
+        <a href="https://www.xiaohongshu.com/explore/6b224e1d000000000a03d302?xsec_token=ABekGdGlsRDgrn0551bMwt2tcqd78dNCVBjmDD2u9Fqwk=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="外景提醒"><span class="mini-memo-label">外景提醒</span>雪松底色深、积雪地面亮，人物穿纯黑或米白大衣时配一把浅蓝或透明伞马上能跳出颜色重心；草坪积雪下路面凹凸不平，穿防滑靴更安全。</aside>
+      </div></article><article class="story pictured has-note">
+      <figure>
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="西安河畔柳堤雪景参考｜水面倒影与长衣动态三连，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-2" data-index="0" aria-label="放大查看第 1 张：风雪河畔黑大衣张开双臂奔跑、侧身捧书与回望倒影的三连竖图">
+          <img src="./assets/item_06.webp" alt="风雪河畔黑大衣张开双臂奔跑、侧身捧书与回望倒影的三连竖图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-2" data-index="1" aria-label="放大查看第 2 张：冷灰河面映出对岸枯树排影与人物黑衣侧影竖构图">
+          <img src="./assets/item_07.webp" alt="冷灰河面映出对岸枯树排影与人物黑衣侧影竖构图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="loc-2" data-index="2" aria-label="放大查看第 3 张：低角度横拍张开双臂跑向雪岸水面的动态背影">
+          <img src="./assets/item_08.webp" alt="低角度横拍张开双臂跑向雪岸水面的动态背影" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 3</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button><button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="切换到第 3 张"></button></div>
+        </div>
+        <figcaption>十二月同城实拍 · 摄影师Ellen（左滑看单张）</figcaption>
+      </figure>
+      <div class="storycopy">
+        <small>2026-12-11 · 小红书 · 摄影师Ellen · 西安雪景</small>
+        <h2>西安河畔柳堤雪景参考｜水面倒影与长衣动态三连</h2>
+        <div class="cos-tags"><span class="cos-tag">河岸倒影</span><span class="cos-tag">风雪大衣</span><span class="cos-tag">叙事三连</span></div>
+        <p>十二月十一日发布的西安雪景人像（原帖未标注具体河岸园名，参考其水岸地形与构图思路）。阴雪天河面像灰镜子一样映出对岸树排，深色长款大衣配一本书或厚围巾站在水边极有冷峻故事感；西安灞河、护城河或渭河沿线有雪时都能找同类柳堤河岸复刻。</p>
+        <a href="https://www.xiaohongshu.com/explore/6b1b76dd000000001003d93b?xsec_token=ABQfiFK24LcCI_38aTlvhEWUiG7uTTJJofjuZ1oL7LdG0=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="构图建议"><span class="mini-memo-label">构图建议</span>想把飘雪拍得清楚，记得让深色水面或暗色枯树当背景衬底；人物背影大景与低头捧书侧颜剪成三连拼图更有电影呼吸感。</aside>
+      </div></article>
+    </section>
+
+    <section id="sec-lighting" class="sec-block">
+      <h2 class="sec-title" style="margin-top:22px">构图与布光拆解 <span class="sec-sub">外景与暗调实战</span></h2>
+      <article class="story pictured has-note">
+      <figure>
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="欧风书房实景八灯拆解｜子母面光配四叶挡板控墙光，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="light-0" data-index="0" aria-label="放大查看第 1 张：欧风书房成片与手绘八灯布置示意图">
+          <img src="./assets/item_09.webp" alt="欧风书房成片与手绘八灯布置示意图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="light-0" data-index="1" aria-label="放大查看第 2 张：实景拍摄现场红字标注灯架位置图">
+          <img src="./assets/item_10.webp" alt="实景拍摄现场红字标注灯架位置图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="light-0" data-index="2" aria-label="放大查看第 3 张：南光pico亮仔显示亮度100%色温4100K特写">
+          <img src="./assets/item_11.webp" alt="南光pico亮仔显示亮度100%色温4100K特写" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 3</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button><button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="切换到第 3 张"></button></div>
+        </div>
+        <figcaption>手绘图与现场机位 · 明锐photographer（左滑看现场）</figcaption>
+      </figure>
+      <div class="storycopy">
+        <small>小红书 · 明锐photographer · 欧风书房八灯</small>
+        <h2>欧风书房实景八灯拆解｜子母面光配四叶挡板控墙光</h2>
+        <div class="cos-tags"><span class="cos-tag">欧风书房</span><span class="cos-tag">子母面光</span><span class="cos-tag">四叶挡板</span></div>
+        <p>器材记录为 A7CR 配 35GM：右前斜下架子母面光（南光 fc120c 配 80 八角柔光箱 + fc120b 配 30° 蜂巢硬光），左前低位放永诺 lux100pro 加 6090 柔光箱补暗部；左后艾蒙拉 halo300x 配 40° 蜂巢勾轮廓与背景，右后永诺 yn150u 加四叶挡板收束光线只照墙面和装饰，其余 k90/k60 与 4100K 的 pico 小灯负责提亮钢琴、桌角和腿部。</p>
+        <a href="https://www.xiaohongshu.com/explore/6ad033160000000012039943?xsec_token=ABCHqmDIehhpZ1q50hltmC0ZkiRWcdQKH-AH0cEba76Iw=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="四叶板妙用"><span class="mini-memo-label">四叶板妙用</span>后方背景灯装上四叶挡板把上下左右收窄，光就只负责点亮背景墙面与摆件，不会跑过来抢人物面光层次。</aside>
+      </div></article><article class="story pictured has-note"><figure><button type="button" class="zoom-btn" data-zoom-btn="1" data-group="light-1" data-index="0" aria-label="放大查看：夜街双灯下扣顶光｜红发角色剥离杂乱霓虹"><img src="./assets/item_12.webp" alt="夜街双灯下扣顶光｜红发角色剥离杂乱霓虹" loading="lazy" decoding="async"></button><figcaption>参数与灯位图 · 跟耿鬼学拍照</figcaption></figure>
+      <div class="storycopy">
+        <small>小红书 · 跟耿鬼学拍照 · 70mm 街景夜拍</small>
+        <h2>夜街双灯下扣顶光｜红发角色剥离杂乱霓虹</h2>
+        <div class="cos-tags"><span class="cos-tag">夜街暗调</span><span class="cos-tag">横杆下扣顶光</span><span class="cos-tag">70mm 参数</span></div>
+        <p>图上样片参数为 LUMIX S 24-70/F2.8，70mm、F4.0、1/200s、ISO1600。主灯 V1 架在横杆做下扣顶光垂直打亮额头与上半张脸，刻意保留眼窝和下颌阴影塑造冷静克制感；斜后上方放 AD200 切出红发和肩部边缘光，让主体跟繁杂的街景霓虹干净分开。</p>
+        <a href="https://www.xiaohongshu.com/explore/6aa0188c000000001001d9ca?xsec_token=ABoPP1-xTLqUbCFNyZJBHenVRMPMGIF8ZT7dKpK-dzl6I=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="绫插一嘴"><span class="mini-memo-label">绫插一嘴</span>拍高冷或反派系角色用横杆顶光特别加分，下巴稍微压低一点，眼神光藏进阴影边界里很有戏剧压迫感。</aside>
+      </div></article><article class="story pictured has-note"><figure><button type="button" class="zoom-btn" data-zoom-btn="1" data-group="light-2" data-index="0" aria-label="放大查看：都市街景侧逆轮廓双灯｜保留夜色氛围不压死背景"><img src="./assets/item_13.webp" alt="都市街景侧逆轮廓双灯｜保留夜色氛围不压死背景" loading="lazy" decoding="async"></button><figcaption>参数与灯位图 · 跟耿鬼学拍照</figcaption></figure>
+      <div class="storycopy">
+        <small>小红书 · 跟耿鬼学拍照 · 52mm 街景双灯</small>
+        <h2>都市街景侧逆轮廓双灯｜保留夜色氛围不压死背景</h2>
+        <div class="cos-tags"><span class="cos-tag">侧逆轮廓</span><span class="cos-tag">Halo 60x</span><span class="cos-tag">52mm 参数</span></div>
+        <p>样片参数为 LUMIX 52mm、F2.8、1/160s、ISO200。机位同侧略抬高放一盏 Halo 60x 当柔和面光，保留脸部自然立体感且压住杂光；斜后高位放 AD200 扫侧逆轮廓光勾亮飘动发梢，同时留住马路和交通灯的微弱现场光，画面更有战斗感。</p>
+        <a href="https://www.xiaohongshu.com/explore/6ab2a053000000001303cb2e?xsec_token=AB9j0VJJ5UYyniDouZxNbFe5xlLMKzSbFN59EtladsVYg=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="环境保留法"><span class="mini-memo-label">环境保留法</span>外拍夜戏别把快门收得太黑，稍微留住一点交通信号灯和远景路灯高光，故事发生的真实感会强很多。</aside>
+      </div></article><article class="story pictured has-note"><figure><button type="button" class="zoom-btn" data-zoom-btn="1" data-group="light-3" data-index="0" aria-label="放大查看：白棚低成本道具布景｜铁链与破纱搭出暗红氛围片"><img src="./assets/item_14.webp" alt="白棚低成本道具布景｜铁链与破纱搭出暗红氛围片" loading="lazy" decoding="async"></button><figcaption>布景对照封面 · 款冬(摄影版)</figcaption></figure>
+      <div class="storycopy">
+        <small>2026-11-20 · 小红书 · 款冬(摄影版) · 视频封面参考</small>
+        <h2>白棚低成本道具布景｜铁链与破纱搭出暗红氛围片</h2>
+        <div class="cos-tags"><span class="cos-tag">白棚DIY布景</span><span class="cos-tag">暗红氛围</span><span class="cos-tag">低成本道具</span></div>
+        <p>原帖为布景布光短视频教学，封面直观给出了纯白影棚前后的反差：用黑色铁链和撕开垂挂的黑纱在白墙前拉出高低错落的弧线，配合红色背景布光或背景纸，立刻搭出适合暗黑骑士、西幻或哥特角色的大景。具体布灯位置与手法可点原帖观看视频演示。</p>
+        <a href="https://www.xiaohongshu.com/explore/6b0038d80000000023011fa5?xsec_token=ABnmoEs6CtxmxUuyYASInLTmEcPMDBVC9FnhTM_VK2E38=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a>
+        <aside class="mini-memo clip-memo" aria-label="省钱小招"><span class="mini-memo-label">省钱小招</span>道具铁链挑轻量塑料款更好悬挂也更安全，垂下的纱网别拉得太绷紧，中间留出自然褶皱挂起来更像废弃神殿。</aside>
+      </div></article>
+    </section>
+
+    <section id="sec-masters" class="master-section sec-block"><h2 class="sec-title">大师摄影作品赏析 <span class="sec-sub">提升审美与用光直觉</span></h2><div class="master-grid">
+        <div class="master-card">
+          <div class="master-head">
+            <h3 class="master-nameplate">Oswaldo Cepeda｜沙丘式窄束切光与冷暖古典张力</h3>
+            <span class="master-style">科幻硬光 · 沙金冷蓝</span>
+          </div>
+          
+      <figure class="master-frame">
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="Oswaldo Cepeda｜沙丘式窄束切光与冷暖古典张力，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-0" data-index="0" aria-label="放大查看第 1 张：Oswaldo Cepeda作品：头巾人物双眼处一道窄束暖光照亮蓝瞳">
+          <img src="./assets/item_19.webp" alt="Oswaldo Cepeda作品：头巾人物双眼处一道窄束暖光照亮蓝瞳" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-0" data-index="1" aria-label="放大查看第 2 张：暖橙背景光柱与人物侧面硬轮廓光对比肖像">
+          <img src="./assets/item_20.webp" alt="暖橙背景光柱与人物侧面硬轮廓光对比肖像" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-0" data-index="2" aria-label="放大查看第 3 张：单侧光勾勒发丝边缘与半张脸的冷峻肖像">
+          <img src="./assets/item_21.webp" alt="单侧光勾勒发丝边缘与半张脸的冷峻肖像" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 3</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button><button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="切换到第 3 张"></button></div>
+        </div>
+        <figcaption>作品整理 · 白玩摄影（左滑看多幅）</figcaption>
+      </figure>
+          <div class="master-points">
+            <p><span class="master-point-label">画面看点</span>以艺名 MoodyDarkRoom 为人熟知，偏爱用窄束硬光精确切过眉眼与鼻梁，其余大面积脸部和环境沉进阴影里；配色克制在沙金暖光与冷蓝灰暗部之间，常借光束造型投影叠出荒漠或建筑肌理，情绪孤独而有史诗感。</p>
+            <p><span class="master-point-label">Cos 借鉴</span>棚拍科幻、沙漠、神明或悬疑向角色时，不用把背景铺满道具，用聚光筒加卡纸挡出一条只扫过双眼的窄光，后面打一柱暗橙色椭圆形墙光就能立刻撑起电影海报气质。</p>
+          </div>
+          <a href="https://www.xiaohongshu.com/explore/695ccbd4000000001a02df58?xsec_token=ABDkw_iW2RNxOQmUksLEyU-tBvAHjE69UKYgB9XYmeo8E=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖赏析 ↗</a>
+        </div>
+        <div class="master-card">
+          <div class="master-head">
+            <h3 class="master-nameplate">KAMIKO｜电车框景与街角动静胶片感</h3>
+            <span class="master-style">日系电影 · 克制颗粒</span>
+          </div>
+          
+      <figure class="master-frame">
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="KAMIKO｜电车框景与街角动静胶片感，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-1" data-index="0" aria-label="放大查看第 1 张：KAMIKO作品：前景车门内虚化乘客与车窗框里看书人物的双层构图">
+          <img src="./assets/item_22.webp" alt="KAMIKO作品：前景车门内虚化乘客与车窗框里看书人物的双层构图" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-1" data-index="1" aria-label="放大查看第 2 张：夕阳金光下的公交站台女孩与前景疾驰模糊的绿色公交车">
+          <img src="./assets/item_23.webp" alt="夕阳金光下的公交站台女孩与前景疾驰模糊的绿色公交车" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 2</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button></div>
+        </div>
+        <figcaption>作品整理 · 美学观察室（1600 赞 · 左滑看站台图）</figcaption>
+      </figure>
+          <div class="master-points">
+            <p><span class="master-point-label">画面看点</span>偏爱老旧街巷、地铁车门和公交站台等都市日常角落，极擅长借门框做前后双层景深叙事，以及用慢一点的快门虚化驶过的公交车来反衬站台里静止不动的人物，搭配克制低饱和的复古胶片色调。</p>
+            <p><span class="master-point-label">Cos 借鉴</span>外拍现代制服、校园或旅人角色时，可以多找地铁屏蔽门、候车亭和斜阳下的斑马线，抓一趟经过的车辆做前景动态虚化，不用刻意摆大动作也能讲出安静的心境。</p>
+          </div>
+          <a href="https://www.xiaohongshu.com/explore/6a9ab32c00000000110333f6?xsec_token=ABrsEfjLVnQptaMjhC1iRJS1gSXv8VouKNyQIsHg03zMY=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖赏析 ↗</a>
+        </div>
+        <div class="master-card">
+          <div class="master-head">
+            <h3 class="master-nameplate">Noemia Prada｜黑白高反差硬光与框式叙事</h3>
+            <span class="master-style">黑白人文 · 几何切割</span>
+          </div>
+          
+      <figure class="master-frame">
+        <div class="carousel" data-carousel="1">
+          <div class="carousel-track" role="region" aria-label="Noemia Prada｜黑白高反差硬光与框式叙事，可左右滑动切换">
+            
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-2" data-index="0" aria-label="放大查看第 1 张：Noemia Prada黑白作品：群鸽飞掠头顶时仰望的少年肖像">
+          <img src="./assets/item_24.webp" alt="Noemia Prada黑白作品：群鸽飞掠头顶时仰望的少年肖像" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-2" data-index="1" aria-label="放大查看第 2 张：斜向硬光将墙面切为黑白对角线，少年与白狗走入光影交界处">
+          <img src="./assets/item_25.webp" alt="斜向硬光将墙面切为黑白对角线，少年与白狗走入光影交界处" loading="lazy" decoding="async">
+        </button>
+      </div>
+      <div class="carousel-slide">
+        <button type="button" class="zoom-btn" data-zoom-btn="1" data-group="master-2" data-index="2" aria-label="放大查看第 3 张：黑暗房间墙面镜框里回眸的女性肖像">
+          <img src="./assets/item_26.webp" alt="黑暗房间墙面镜框里回眸的女性肖像" loading="lazy" decoding="async">
+        </button>
+      </div>
+          </div>
+          <span class="carousel-badge" aria-live="polite">1 / 3</span>
+          <button type="button" class="carousel-nav prev" data-carousel-nav="-1" aria-label="上一张" disabled>‹</button>
+          <button type="button" class="carousel-nav next" data-carousel-nav="1" aria-label="下一张">›</button>
+          <div class="carousel-dots"><button type="button" class="carousel-dot is-active" data-carousel-dot="0" aria-label="切换到第 1 张" aria-current="true"></button><button type="button" class="carousel-dot" data-carousel-dot="1" aria-label="切换到第 2 张"></button><button type="button" class="carousel-dot" data-carousel-dot="2" aria-label="切换到第 3 张"></button></div>
+        </div>
+        <figcaption>作品整理 · 负像之诗（1711 赞 · 左滑看更多）</figcaption>
+      </figure>
+          <div class="master-points">
+            <p><span class="master-point-label">画面看点</span>直接用黑白高反差滤掉杂乱色彩信息，把叙事全部交给明暗关系和线条几何：斜切墙面的硬太阳光、人群之外飞动的鸟影，以及深暗室内镜框里的二次构图，都把目光死死吸引到人物神态上。</p>
+            <p><span class="master-point-label">Cos 借鉴</span>如果外景背景色实在太花太杂救不回来，不妨试着挑两三张剪成黑白高对比副图，专门找有强斜阳光的素色老墙或老式窗镜拍剪影和回眸，很容易出耐看的胶片味。</p>
+          </div>
+          <a href="https://www.xiaohongshu.com/explore/6aace4e1000000002802c019?xsec_token=AB5L3lXiiKt6fuyYQ9xH6Vf4ffDTMbf3_CN4BiLxmt4q4=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖赏析 ↗</a>
+        </div></div></section>
+    <section id="sec-color" class="briefs sec-block"><h2 class="sec-title">调色后期与轻量干货</h2><p><b>外景白发逆光通透感 LR 蒙版参数</b>：小红书「帝皇铠甲合体亓弦一大王桀桀桀」十一月底分享（148 赞）：原片发闷压暗，LR 全局曝光 +0.2、对比 -40、高光 -20、阴影 +30、白色色阶 +5、自然饱和度 +30；人物主体蒙版色温 +10、色调 +5、高光 -15，背景蒙版色温 +10、色调 -15 并局部加光源蒙版。 <a href="https://www.xiaohongshu.com/explore/6b0c383e000000001603e3dd?xsec_token=ABJVygjgLg_HeUCaE8alk-S3aVfGSe_Zd6mCtJxz_eoYA=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a></p><p><b>青蓝冷调配暖金棕动漫风 LR 拆解</b>：小红书「Zachary」分享欧式暗调冷暖对冲参数：曝光 +0.25、高光 -27、阴影 +18 救回暗部，曲线暗色调 +18 且蓝色曲线高光加蓝；颜色分级将阴影和高光偏青蓝以衬托金色灯具与暖色服饰，再拉高绿/蓝原色饱和度与少量辉光。 <a href="https://www.xiaohongshu.com/explore/69e5eb7d000000001d01ad5b?xsec_token=ABJbuHX96yveRw4GpkYMgXOv2SAA1kbRt1usu-KwgSKNo=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a></p><p><b>日系晴空动漫感 LR + PS 全流程思路</b>：小红书「壮壮Sight」整理（1082 赞）：先提高亮度与鲜艳度、微降饱和，曲线略抬暗部降高光；混色器把黄绿蓝向青走并提明度，颜色分级阴影与高光加青蓝，单独给天空拉蒙版压细节，最后进 PS 用 CMYK 小 S 曲线加可选颜色微调云层青调。 <a href="https://www.xiaohongshu.com/explore/69e34167000000001b0005ce?xsec_token=ABSlNjKAIossVY908QNIdPOa07h6FY2lqAiRAUrFNn8eM=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a></p><p><b>绿叶转金黄与无色辉光纯调色思路</b>：小红书「法索」十二月初前后对照（136 赞）：不想等到全叶变黄时，先用颜色校准把绿叶拉向黄调，再去颜色编辑器压低橙黄饱和度免得刺眼艳丽，转图后进 Camera Raw 微调并叠一层无色轻辉光，暗闷林荫瞬间转暖。 <a href="https://www.xiaohongshu.com/explore/6b0f996700000000290252e1?xsec_token=AB9RSZ_caSkyuJa68_ZdO2UM3g7Mk-iTrT9QZ2435vwTs=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a></p><div class="brief-item has-note"><p><b>偏梅红室内棚拍去偏色与补窗光救场</b>：小红书「壮壮人」分享室内流萤原片修正流程：原图发梅红且白平衡偏黄发灰时，先校正白平衡还原肤色并拉开影调对比，再进校准面板拉出偏复古油画的润感，最后进 PS 修掉穿帮灯架、补贴木窗光影素材让画面不再发堵。 <a href="https://www.xiaohongshu.com/explore/69caa57200000000210075b0?xsec_token=AB8tsLTtGbSOe2XZxlnrS9h9Bq1nwdG-7e-xpGQpqvt8U=&amp;xsec_source=pc_search" target="_blank" rel="noopener noreferrer">看原帖 ↗</a></p><aside class="mini-memo clip-memo" aria-label="随身口诀"><span class="mini-memo-label">随身口诀</span>棚拍偏色别急着套滤镜：先改白平衡还原本色、拉开对比度，再分蒙版把人物跟背景冷暖拆开。</aside></div></section>
+
+    <footer class="sheet-footer">
+      <span>点击图片可全屏放大 · 带页码图片框支持左滑切图 · 点顶部往期可切历史周刊与专题</span>
+      <span>西安 · 2026-12-22</span>
+    </footer>
+  </section>
+</main>
+
+<dialog class="lightbox-dialog" id="lightbox" aria-label="大图预览">
+  <div class="lightbox-wrap">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button>
+    <span class="lightbox-counter" id="lightboxCounter" hidden></span>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="上一张" hidden>‹</button>
+    <img class="lightbox-img" id="lightboxImg" alt="">
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="下一张" hidden>›</button>
+  </div>
+</dialog>
+
+<dialog class="archive-dialog" id="archiveModal" aria-label="往期合集">
+  <div class="modal-card">
+    <button type="button" class="modal-close" id="archiveClose" aria-label="关闭">×</button>
+    <h3>绫语外拍签 · 往期合集</h3>
+    <div class="archive-filters" id="archiveFilters" role="group" aria-label="期别筛选">
+      <button type="button" class="archive-filter is-active" data-archive-filter="all" aria-pressed="true">全部</button>
+      <button type="button" class="archive-filter" data-archive-filter="weekly" aria-pressed="false">周刊</button>
+      <button type="button" class="archive-filter" data-archive-filter="special" aria-pressed="false">专题</button>
+    </div>
+    <ul class="archive-list" id="archiveList">
+      <li><a class="archive-link" href="../../issues/2026-12-22/"><div class="archive-meta"><span class="archive-badge is-weekly">周刊</span><b>2026-12-22</b> · 绫语外拍签 · 西安周刊</div><span class="archive-title">西安冬日外拍与 Cosplay 摄影参考</span></a></li><li><a class="archive-link" href="../../specials/2026-12-17-xian-snow/"><div class="archive-meta"><span class="archive-badge is-special">专题</span><b>2026-12-17</b> · 绫语外拍签 · 雪景特刊</div><span class="archive-title">西安雪景外拍与 Cosplay 摄影特刊</span></a></li><li><a class="archive-link" href="../../issues/2026-12-15/"><div class="archive-meta"><span class="archive-badge is-weekly">周刊</span><b>2026-12-15</b> · 绫语外拍签 · 西安周刊</div><span class="archive-title">西安冬日外拍与 Cosplay 摄影参考</span></a></li><li><a class="archive-link" href="../../issues/2026-12-11/"><div class="archive-meta"><span class="archive-badge is-weekly">周刊</span><b>2026-12-11</b> · 绫语外拍签 · 西安周刊</div><span class="archive-title">西安冬日外拍与 Cosplay 摄影参考</span></a></li>
+    </ul>
+  </div>
+</dialog>
+
+<script type="application/json" id="archiveSeed">{"basePrefix":"../../","archiveList":[{"id":"weekly-2026-12-22","type":"weekly","date":"2026-12-22","edition":"绫语外拍签 · 西安周刊","title":"西安冬日外拍与 Cosplay 摄影参考","topic":"","path":"issues/2026-12-22/"},{"id":"special-2026-12-17-xian-snow","type":"special","date":"2026-12-17","edition":"绫语外拍签 · 雪景特刊","title":"西安雪景外拍与 Cosplay 摄影特刊","topic":"西安雪景外拍特刊","path":"specials/2026-12-17-xian-snow/"},{"id":"weekly-2026-12-15","type":"weekly","date":"2026-12-15","edition":"绫语外拍签 · 西安周刊","title":"西安冬日外拍与 Cosplay 摄影参考","topic":"","path":"issues/2026-12-15/"},{"id":"weekly-2026-12-11","type":"weekly","date":"2026-12-11","edition":"绫语外拍签 · 西安周刊","title":"西安冬日外拍与 Cosplay 摄影参考","topic":"","path":"issues/2026-12-11/"}]}</script>
+<script>
+(() => {
+  const seedEl = document.getElementById('archiveSeed');
+  let seedData = {};
+  try {
+    seedData = JSON.parse(seedEl?.textContent || '{}');
+  } catch {}
+  const BASE_PREFIX = typeof seedData.basePrefix === 'string' ? seedData.basePrefix : './';
+  let archiveItems = Array.isArray(seedData.archiveList) ? seedData.archiveList : [];
+  let activeFilter = 'all';
+
+  function syncCarousel(box) {
+    const track = box.querySelector('.carousel-track');
+    const badge = box.querySelector('.carousel-badge');
+    const prevBtn = box.querySelector('.carousel-nav.prev');
+    const nextBtn = box.querySelector('.carousel-nav.next');
+    const dots = [...box.querySelectorAll('.carousel-dot')];
+    const total = dots.length || box.querySelectorAll('.carousel-slide').length;
+    if (!track || total <= 1) return;
+    const w = Math.max(1, track.clientWidth);
+    const idx = Math.max(0, Math.min(total - 1, Math.round(track.scrollLeft / w)));
+    if (badge) badge.textContent = String(idx + 1) + ' / ' + String(total);
+    dots.forEach((d, i) => {
+      const active = i === idx;
+      d.classList.toggle('is-active', active);
+      if (active) d.setAttribute('aria-current', 'true');
+      else d.removeAttribute('aria-current');
+    });
+    if (prevBtn) prevBtn.disabled = idx <= 0;
+    if (nextBtn) nextBtn.disabled = idx >= total - 1;
+  }
+
+  for (const box of document.querySelectorAll('.carousel[data-carousel="1"]')) {
+    const track = box.querySelector('.carousel-track');
+    if (!track) continue;
+    let raf = 0;
+    let pendingIdx = null;
+    let pendingTimer = 0;
+    const totalSlides = box.querySelectorAll('.carousel-slide').length;
+    function setTarget(targetIdx) {
+      const clamped = Math.max(0, Math.min(totalSlides - 1, targetIdx));
+      pendingIdx = clamped;
+      clearTimeout(pendingTimer);
+      pendingTimer = setTimeout(() => {
+        pendingIdx = null;
+        syncCarousel(box);
+      }, 480);
+      track.scrollTo({ left: clamped * Math.max(1, track.clientWidth), behavior: 'smooth' });
+    }
+    track.addEventListener('scroll', () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        syncCarousel(box);
+      });
+    }, { passive: true });
+    track.addEventListener('scrollend', () => {
+      pendingIdx = null;
+      clearTimeout(pendingTimer);
+      syncCarousel(box);
+    }, { passive: true });
+    box.addEventListener('click', e => {
+      const nav = e.target.closest('[data-carousel-nav]');
+      if (nav) {
+        const w = Math.max(1, track.clientWidth);
+        const cur = pendingIdx !== null ? pendingIdx : Math.round(track.scrollLeft / w);
+        const delta = Number(nav.dataset.carouselNav || 0);
+        setTarget(cur + delta);
+        return;
+      }
+      const dot = e.target.closest('[data-carousel-dot]');
+      if (dot) {
+        setTarget(Number(dot.dataset.carouselDot || 0));
+      }
+    });
+  }
+  window.addEventListener('resize', () => {
+    for (const box of document.querySelectorAll('.carousel[data-carousel="1"]')) syncCarousel(box);
+  }, { passive: true });
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  const lbClose = document.getElementById('lightboxClose');
+  const lbPrev = document.getElementById('lightboxPrev');
+  const lbNext = document.getElementById('lightboxNext');
+  const lbCounter = document.getElementById('lightboxCounter');
+  let lastTrigger = null;
+  let lbSlides = [];
+  let lbIndex = 0;
+
+  function showSlide(idx) {
+    if (!lbSlides.length) return;
+    lbIndex = Math.max(0, Math.min(lbSlides.length - 1, idx));
+    const item = lbSlides[lbIndex];
+    lbImg.src = item.src;
+    lbImg.alt = item.alt;
+    const multi = lbSlides.length > 1;
+    if (lbCounter) {
+      lbCounter.hidden = !multi;
+      lbCounter.textContent = String(lbIndex + 1) + ' / ' + String(lbSlides.length);
+    }
+    if (lbPrev) {
+      lbPrev.hidden = !multi;
+      lbPrev.disabled = lbIndex <= 0;
+    }
+    if (lbNext) {
+      lbNext.hidden = !multi;
+      lbNext.disabled = lbIndex >= lbSlides.length - 1;
+    }
+  }
+
+  function closeLightbox() {
+    if (lb?.open) lb.close();
+  }
+
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-zoom-btn="1"]');
+    if (btn) {
+      const img = btn.querySelector('img');
+      if (!img) return;
+      lastTrigger = btn;
+      const group = btn.dataset.group;
+      if (group) {
+        const groupBtns = [...document.querySelectorAll('button[data-zoom-btn="1"][data-group]')].filter(b => b.dataset.group === group);
+        lbSlides = groupBtns.map(b => {
+          const im = b.querySelector('img');
+          return { src: im?.currentSrc || im?.src || '', alt: im?.alt || '' };
+        }).filter(s => s.src);
+        showSlide(Number(btn.dataset.index || 0));
+      } else {
+        lbSlides = [{ src: img.currentSrc || img.src, alt: img.alt || '' }];
+        showSlide(0);
+      }
+      lb.showModal();
+      lbClose?.focus();
+      return;
+    }
+    if (e.target === lbPrev) { showSlide(lbIndex - 1); return; }
+    if (e.target === lbNext) { showSlide(lbIndex + 1); return; }
+    if (e.target === lb || e.target === lbClose) {
+      closeLightbox();
+    }
+  });
+
+  lb?.addEventListener('keydown', e => {
+    if (!lb.open) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); showSlide(lbIndex - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); showSlide(lbIndex + 1); }
+  });
+
+  let activeTouchId = null;
+  let touchStartX = 0;
+  let touchStartY = 0;
+  lb?.addEventListener('touchstart', e => {
+    if (e.touches.length !== 1) {
+      activeTouchId = null;
+      return;
+    }
+    const t = e.changedTouches?.[0];
+    if (!t) return;
+    activeTouchId = t.identifier;
+    touchStartX = t.clientX;
+    touchStartY = t.clientY;
+  }, { passive: true });
+  lb?.addEventListener('touchcancel', () => {
+    activeTouchId = null;
+  }, { passive: true });
+  lb?.addEventListener('touchend', e => {
+    if (activeTouchId === null || lbSlides.length <= 1) {
+      activeTouchId = null;
+      return;
+    }
+    const t = [...(e.changedTouches || [])].find(pt => pt.identifier === activeTouchId);
+    activeTouchId = null;
+    if (!t) return;
+    const dx = t.clientX - touchStartX;
+    const dy = t.clientY - touchStartY;
+    if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+      showSlide(dx < 0 ? lbIndex + 1 : lbIndex - 1);
+    }
+  }, { passive: true });
+
+  lb?.addEventListener('close', () => {
+    activeTouchId = null;
+    lbImg?.removeAttribute('src');
+    lbImg?.setAttribute('alt', '');
+    lbSlides = [];
+    const target = lastTrigger;
+    lastTrigger = null;
+    target?.focus?.();
+  });
+
+  const modal = document.getElementById('archiveModal');
+  const openBtn = document.getElementById('openArchiveBtn');
+  const closeBtn = document.getElementById('archiveClose');
+  const filterWrap = document.getElementById('archiveFilters');
+  const archiveUl = document.getElementById('archiveList');
+
+  const WEEKLY_RE = new RegExp('^issues/\\d{4}-\\d{2}-\\d{2}/$');
+  const SPECIAL_RE = new RegExp('^specials/\\d{4}-\\d{2}-\\d{2}-[a-z0-9][a-z0-9-]{0,47}/$');
+
+  function normalizeClientItem(raw) {
+    if (!raw || typeof raw !== 'object') return null;
+    const type = raw.type === 'special' ? 'special' : (raw.type === 'weekly' ? 'weekly' : '');
+    if (!type) return null;
+    const date = String(raw.date || '').trim();
+    const title = String(raw.title || '').trim();
+    if (!date || !title) return null;
+    let rel = String(raw.path ?? raw.url ?? '').trim();
+    if (rel.startsWith('./') && rel !== './') rel = rel.slice(2);
+    if (!rel || rel.startsWith('//') || rel.includes('\\') || rel.includes('..') || /%2e/i.test(rel) || /[\s"'<>]/.test(rel)) {
+      return null;
+    }
+    if (rel !== './') {
+      const re = type === 'special' ? SPECIAL_RE : WEEKLY_RE;
+      if (!re.test(rel)) return null;
+    }
+    return {
+      type,
+      date,
+      edition: String(raw.edition || ''),
+      title,
+      rel,
+    };
+  }
+
+  function renderArchiveList() {
+    if (!archiveUl) return;
+    const normalized = archiveItems.map(normalizeClientItem).filter(Boolean);
+    const list = activeFilter === 'all'
+      ? normalized
+      : normalized.filter(it => it.type === activeFilter);
+    archiveUl.textContent = '';
+    if (!list.length) {
+      const li = document.createElement('li');
+      li.className = 'archive-empty';
+      li.textContent = activeFilter === 'special' ? '还没有已发布的专题，需要时直接点名创作就行' : '暂无符合条件的往期记录';
+      archiveUl.appendChild(li);
+      return;
+    }
+    for (const it of list) {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.className = 'archive-link';
+      a.href = it.rel === './' ? BASE_PREFIX : BASE_PREFIX + it.rel;
+
+      const meta = document.createElement('div');
+      meta.className = 'archive-meta';
+      const badge = document.createElement('span');
+      const isSp = it.type === 'special';
+      badge.className = 'archive-badge ' + (isSp ? 'is-special' : 'is-weekly');
+      badge.textContent = isSp ? '专题' : '周刊';
+      meta.appendChild(badge);
+      const b = document.createElement('b');
+      b.textContent = it.date;
+      meta.appendChild(b);
+      meta.appendChild(document.createTextNode(' · ' + it.edition));
+
+      const sp = document.createElement('span');
+      sp.className = 'archive-title';
+      sp.textContent = it.title;
+
+      a.appendChild(meta);
+      a.appendChild(sp);
+      li.appendChild(a);
+      archiveUl.appendChild(li);
+    }
+  }
+
+  filterWrap?.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-archive-filter]');
+    if (!btn) return;
+    activeFilter = btn.dataset.archiveFilter || 'all';
+    for (const fBtn of filterWrap.querySelectorAll('.archive-filter')) {
+      const active = fBtn === btn;
+      fBtn.classList.toggle('is-active', active);
+      fBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+    renderArchiveList();
+  });
+
+  openBtn?.addEventListener('click', () => {
+    renderArchiveList();
+    modal?.showModal();
+    closeBtn?.focus();
+    fetch(BASE_PREFIX + 'archive.json', { cache: 'no-cache' })
+      .then(r => (r.ok ? r.json() : null))
+      .then(items => {
+        if (!Array.isArray(items)) return;
+        const valid = items.map(normalizeClientItem).filter(Boolean);
+        archiveItems = items;
+        openBtn.textContent = '往期合集 (' + String(valid.length) + ')';
+        if (modal?.open) renderArchiveList();
+      })
+      .catch(() => {});
+  });
+  modal?.addEventListener('click', e => {
+    if (e.target === modal || e.target === closeBtn) modal.close();
+  });
+  modal?.addEventListener('close', () => openBtn?.focus?.());
+})();
+</script>
+</body>
+</html>
